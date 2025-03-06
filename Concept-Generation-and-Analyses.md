@@ -40,8 +40,29 @@ FEA on our custom end effector brackets has been completed. We were discussing m
 *Displacement Results of Bracket Assembly using 1060 Aluminum*
 
 ### Arm Base
-More progress has been made on the CAD, mainly on the base design - changing it from a simple circular plate to a more realistic final design. See the picture below. Also finite element analysis (FEA) work has begun to optomize the shape of the linkage arms to resist bending, I have also attached a few images of FEA results for the original linkage arm cross section seen in the previous CAD models as well as one for an H-Beam. More shape iterations are currently in progress. --Ishan
+More progress has been made on the CAD, mainly on the base design - changing it from a simple circular plate to a more realistic final design. See the picture below. --Ishan
 
+![415394634-08d850e3-d082-4446-bb39-771a2fc63d10](https://github.com/user-attachments/assets/6a5970bc-76de-41f0-bb2c-5745ff18ce79)
+*New Base first Revision - Packaging of RB-150 and Base Servo, Holes for Bolting/Clamping*
+
+*** Arm Linkage FEA
+Finite element analysis (FEA) work has begun to optimize the shape of the linkage arms to resist bending, I have also attached a few images of FEA results for the original linkage arm cross section seen in the previous CAD models as well as one for an H-Beam. More shape iterations are currently in progress.
+
+
+![415395587-1798d9d4-c846-47d8-9939-0e955c9f081e](https://github.com/user-attachments/assets/00532229-75f1-42b0-b900-6c00e3b8befc)
+*Original Cross Section FEA Displacement with 2N Point Force Applied*
+
+![415395147-c0dae856-4a53-4b73-aecc-f96dd9aa1642](https://github.com/user-attachments/assets/36f9c071-0df7-4a55-8f33-092e0cd4c277)
+*H-Beam FEA Displacement Results with 2N Point Force Applied*
+
+## 2/27/2025
+### Individual Component Analyses and Project Poster
+This week was focused on each of our team members completing an individual component analysis for a part in the robotic arm. All of these analysis reports are uploaded to this repository to be viewed. These analyses helped justify the design decisions made in our engineering design process.
+
+Additionally, we made our project poster to be shown at our school's Winter Design Review on March 13th. This poster summarizes the project and has also been uploaded to this repository.
+
+![Anteater Dynamics Poster](https://github.com/user-attachments/assets/176d1f63-bb1b-4136-bcdd-5c3a7435b8c9)
+*Design Review Poster [(Please click here for a better resolution)](https://github.com/ishan-malik-25/AnteaterDynamics/blob/main/Anteater%20Dynamics%20Poster.pdf)*
 
 
 
