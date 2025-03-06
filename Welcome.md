@@ -4,5 +4,4 @@ Hello! We are Anteater Dynamics, a senior design project team here at the Univer
 
 This GitHub will serve as one of our forms of public documentation. 
 
-
-![IMG_0870](https://github.com/user-attachments/assets/cf9229bf-1f82-4053-a373-9068e75b1205)
+![IMG_0870 PNG smoll](https://github.com/user-attachments/assets/ea6bdac4-337c-4b7a-bc59-bbbaf8c02a1d)
